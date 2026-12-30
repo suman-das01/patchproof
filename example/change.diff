@@ -1,0 +1,8 @@
+--- a/example/shipping.mjs
++++ b/example/shipping.mjs
+@@ -1 +1,4 @@
+-export function shippingPaise(subtotal) {
++export function shippingPaise(subtotal, express = false) {
++  if (express) {
++    return 9900;
++  }

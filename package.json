@@ -1,0 +1,10 @@
+{
+  "name": "patchproof",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=24"},
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "demo": "node example/demo.mjs && node example/mutation.mjs"
+  }
+}
